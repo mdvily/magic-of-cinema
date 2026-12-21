@@ -1,0 +1,52 @@
+---
+title: 'Avengers 5: Doomsday Is NOT Doomed'
+publishDate: 2026-12-20T21:35:40.582Z
+tags:
+  - Action
+  - Drama
+  - Sci-Fi
+  - Superhero
+excerpt: 'To me, my X-Men.'
+movie:
+  title: 'Avengers: Doomsday'
+  year: 2026
+  director: Joe Russo
+  runtime: 152
+  posterUrl: 'https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg'
+  backdropUrl: 'https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg'
+  tmdbId: 1003596
+  genres:
+    - Science Fiction
+    - Action
+    - Adventure
+rating:
+  story: 18
+  visuals: 20
+  characters: 18
+  acting: 20
+  music: 20
+---
+
+# Hello. Unfortunately, I could not complete the MCU Multiverse Saga, due to scheduling difficulties. However, I swear I have seen all 15 of them building up to Avengers' fifth official installment. **Avengers 5: Doomsday** is the 39th Marvel Cinematic Universe film, with sadly, the most criticism of rotten tomatoes, even getting down to a 39%, and even some audience members gave a negative review to this film. But how did this come to be, and was Doctor Doom even expected to be the main antagonist? No, that was supposed to be Kang. But because his actor Jonathan Majors got fired and put in prison for the assault and harassment of his ex-girlfriend, Grace Jabbari. And that is how Avengers: The Kang Dynasty was cancelled. Fortunately, Anthony and Joe Russo returned to direct Avengers: Doomsday instead. Even more bad news, the film began filming before a completed script. This delayed its May 2026 release by 7 months. And now that Avengers Doomsday is officially out, do I think that the hate for the movie was justified, or if I need to make these critics “beg for \*\*\*\* long before I grant-” just kidding, that is their opinion, which is fine. The point is, do I agree? I will try my best to keep the spoilers entirely out of the picture, but no promises. Mild spoiler alert.
+
+# **Story**
+
+# This film is most criticized for the storytelling, and I must say there are certainly reasons why that I somewhat agree with, even though I do not find the low scores fair. But I might as well start off with the positives. First, the movie has my favorite tone of any Marvel Cinematic Universe movie. It is depressing, because you never know who will live or die. Due to the threat of the incursions (multiple realities colliding), no character is safe. This film is an emotional tour de force, with such heartbreaking sacrifices, and killing off these characters makes sense in order to convey how grand of a threat Victor Von Doom is. The ending, which I cannot say, because I said no spoilers, is heartbreaking, because despite how hard the Avengers, Wakandans, X-Men and Fantastic Four try to defeat Doom, this all could have been avoided if Mr. Fantastic had not trusted Victor in the first place, despite his wife's warnings. But there are a couple of jokes. But this is not tonally inconsistent, because the humor comes right before the drama. This does an excellent job to catch you off guard. And while the ending is heartbreaking, there is an appropriate amount of hope in the mix. I also find the pacing underrated. I think although it is flawed, it still helps to enhance how dire this situation is, because they all happen at an appropriate time, and the film slowly gets more and more depressing. My final praise is the dialogue. Each sentence either narrates the story without falling into the “Telling without showing” trap, or reminds you of how iconic and complex these characters are. And yet, the story is not perfect. I do want to digest the only complaint I have with this film's writing outside of the characters: there could have been more time to breathe. So much happens, but I was not able to process it, because the film just kept going. In all honesty, this could have been three hours long, and I would still appreciate it. Also, yes, there was little buildup to this, but it was not Marvel's fault. Who was supposed to know Jonathan Majors as Kang would be removed from the studio? **VERDICT: 18/20**
+
+# **Visuals**
+
+# This film looks absolutely magnificent, in every regard. The action scenes are intense, expertly choreographed and easy to follow. I knew what was happening in every single shot. My favorites are likely the opening battle, Avengers vs. X-Men and especially the final battle. They all kept me either at the edge of my seat or in tears. The shots do an excellent job of that, such as Doctor Doom catching Thor's hammer with a finger, or Cyclops taking off his glasses and going crazy at the Sentinels. They help to remind you how much danger this multiverse is in. The cinematography is also a high, even if there are a lot of close-ups. Not a problem, just me noticing something. But there are also establishing shots, which showcase the scale. The costuming is some of the best of the MCU. They let you know whose side these characters are on, they are highly accurate to the characters' personality and the impact of their superpowers. I struggle to think I can ask for any more. And lastly, the theme colors are red and green. Red highlights how severe this situation is, and green reminds you of Doctor Doom's sinister nature. Even if folks disliked the editing, I did not. **VERDICT: 20/20**
+
+# **Characters**
+
+# My least favorite aspect of the story is the characters. I do not find them anywhere near bad, but I do feel like some of them, such as most of the thunderbolts/new avengers and young avengers had nothing to do. But most of them did! The main character is Thor. Thor has a complex character conflict: does he want to take Doctor Doom down or be there for his adopted daughter Love? I was genuinely conflicted on which was going to happen at first and what happens to him in the end is heartbreaking. Captain America/Steve Rogers is the catalyst for Doctor Doom's sinister nature. You see, when he went back in time to live with Peggy, this accidentally killed Victor Von Doom's wife and son. Scott “Ant-Man” Lang saves the X-Men's planet, by destroying what was supposed to be its end: the plasma cannon. Does he live? I will not say. Professor X, Magneto and Cyclops fight to keep their planet safe, even if it means their end. This sparks in a prominent theme of resilience and dignity despite hazardous circumstances. The emotional aspect comes from Reed Richards and Susan “Sue” Storm. When they apologize for trusting Victor, my tears hit the ground. My favorite hero duo is Gambit and Shang-Chi. I love how they both reflect on what the movie is supposed to be about. Gambit represents how jaw-dropping it is, and Shang-Chi's failed efforts show the heartbreak. So most of the protagonists have something to do. They do not develop, but they are not supposed to. This film is a tragedy, so them not changing by the end is the entire point. But how good of a villain is Doctor Doom? Absolutely sensational. I think that Doctor Doom is the second greatest MCU antagonist, right behind Thanos. He gives the film a massive scale, has a sympathetic backstory and possesses a lot of strong moments to prove how much of a threat he is. **VERDICT: 18/20**
+
+# **Acting**
+
+# Every single actor puts in their all for every single character in the movie. Like these were the characters that they were made to portray. In fact, many of them are acclaimed for these roles. All of them know when to deliver lines seriously, dryly, cheekily or silently. For the comedic actors, you have Channing Tatum as Gambit, Lewis Pullman as Sentry and and David Harbour as the Red Guardian. I laughed hard at every single joke any of them made, because their voices, facial expressions and eye movement are never exaggerated, or understated. For the serious actors, you have the late Sir Patrick Stewart (May he rest in peace) and Sir Ian McKellen as Professor X and Magneto, Vanessa Kirby as Sue Storm and Chris Hemsworth as Thor. Each of them have such severity in their speaking tone and when they drop lines, I cry. This is because of how much care and effort they put in to everything their character does. To represent how splendacious their characters are, we have James Marsden as Cyclops, Chris Evans as Captain America and Letitia Wright as Shuri. I would say it works because these actors show and do not tell. A lot. How? With their eye movement, and I always get the message. But my favorite portrayal is easily Robert Downey Jr. as Doctor Victor Von Doom. Why? He has this uncomforting and fearsome voice that feels entirely appropriate to this character. And before the big reveal, we just see his eyes. They narrate how he feels, rather in be fear, anger or pain and sorrow. **VERDICT: 20/20**
+
+# **Music**
+
+# The music is my favorite aspect of this feature, and I find it the best of 2026. First off, the music is never too loud, nor too quiet. I heard every single beat I needed to, but also heard the sound effects and dialogue. It captures every theme of this film, rather it be comical, dramatic, tragic or action-packed. This helps to keep the audience at the edge of their seats the entire movie. The film also has this epic brass with an even more so choir that conveys how severe the action scenes are. At the same time, I feel like if the film did not have those, it would be missing something, as the previous four Avengers movies did. Doctor Doom's motif as well sounds like an upgrade to Thanos' more simple one. This works because Doom is an even more complex villain than Thanos, with more personal motives, which the music understands. And for the final praise, if you watch the movie, notice how during character deaths, the music occasionally comes to a complete halt. All we sense are the shots. This is because of how the film wants to let you sink in how much it hurts and I do not know why, but it did for me. **VERDICT: 20/20**
+
+# **In conclusion**, do I think that Avengers 5: Doomsday deserved all of the widespread dislike it got from critics? Absolutely not! I feel as the film is among the multiverse saga's greatest and most underrated. Yes, character overcrowding and little breathing room keeps the film from being perfect, but the movie is exceptional nonetheless. It has strong stakes, humorous comedy, a heartbreaking ending, gorgeous visuals, a perfect villain, a fantastic cast and one of the greatest musical scores made this decade. If you have not seen this movie, see the projects required for this, and give it a go. **Final Score: 96%**
