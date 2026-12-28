@@ -3,7 +3,7 @@ title: MCU Movies Tier List
 publishDate: 2026-12-28T22:59:58.080Z
 excerpt: ''
 tiers:
-  - name: S
+  - name: S+
     color: '#8000FF'
     cards:
       - title: 'Avengers: Endgame'
