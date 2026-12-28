@@ -4,22 +4,39 @@ publishDate: 2026-12-28T22:59:58.080Z
 excerpt: ''
 tiers:
   - name: S
-    color: '#f6c453'
-    cards: []
-  - name: S
-    color: '#f6c453'
+    color: '#8000FF'
     cards:
-      - title: ''
-      - title: ''
-      - title: ''
-      - title: ''
-      - title: ''
-      - title: ''
-      - title: ''
-      - title: ''
-      - title: ''
-      - title: ''
-      - title: Captain America
+      - title: 'Avengers: Endgame'
+        posterUrl: 'https://image.tmdb.org/t/p/w500/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg'
+      - title: 'Avengers: Infinity War'
+        posterUrl: 'https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg'
+      - title: 'Spider-Man: Brand New Day'
+        posterUrl: 'https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg'
+  - name: S
+    color: '#FF0000'
+    cards:
+      - title: 'Captain America: The Winter Soldier'
+        posterUrl: 'https://image.tmdb.org/t/p/w500/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg'
+      - title: The Avengers
+        posterUrl: 'https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg'
+      - title: Guardians of the Galaxy
+        posterUrl: 'https://image.tmdb.org/t/p/w500/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg'
+      - title: Guardians of the Galaxy Vol. 3
+        posterUrl: 'https://image.tmdb.org/t/p/w500/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg'
+      - title: Iron Man
+        posterUrl: 'https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg'
+      - title: Thunderbolts*
+        posterUrl: 'https://image.tmdb.org/t/p/w500/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg'
+      - title: 'Avengers: Doomsday'
+        posterUrl: 'https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg'
+      - title: 'The Fantastic 4: First Steps'
+        posterUrl: 'https://image.tmdb.org/t/p/w500/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg'
+      - title: 'Thor: Ragnarok'
+        posterUrl: 'https://image.tmdb.org/t/p/w500/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg'
+      - title: Black Panther
+        posterUrl: 'https://image.tmdb.org/t/p/w500/uxzzxijgPIY7slzFvMotPv8wjKA.jpg'
+      - title: 'Captain America: Civil War'
+        posterUrl: 'https://image.tmdb.org/t/p/w500/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg'
       - title: 'Spider-Man: No Way Home'
         posterUrl: 'https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg'
   - name: A
