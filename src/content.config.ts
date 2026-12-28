@@ -15,14 +15,26 @@ import { glob, file } from "astro/loaders";
 
 /* ------------------------------ shared bits ------------------------------ */
 
+/**
+ * Optional URL field. TinaCMS writes an empty string ("") for a blank field
+ * rather than omitting it, and "" fails z.string().url() — which hard-fails the
+ * whole Astro build (even on draft posts, since content is validated before the
+ * draft filter). Treat "" as absent so a blank cover/poster/avatar never breaks
+ * the build.
+ */
+const optionalUrl = z.preprocess(
+  (v) => (v === "" ? undefined : v),
+  z.string().url().optional(),
+);
+
 const movieSchema = z
   .object({
     title: z.string(),
     year: z.number().int().optional(),
     director: z.string().optional(),
     runtime: z.number().int().optional(),
-    posterUrl: z.string().url().optional(),
-    backdropUrl: z.string().url().optional(),
+    posterUrl: optionalUrl,
+    backdropUrl: optionalUrl,
     tmdbId: z.number().int().optional(),
     genres: z.array(z.string()).optional(),
   })
@@ -60,7 +72,7 @@ const reviews = defineCollection({
 
 const tierCardSchema = z.object({
   title: z.string(),
-  posterUrl: z.string().url().optional(),
+  posterUrl: optionalUrl,
   description: z.string().optional(),
 });
 
@@ -76,7 +88,7 @@ const tierLists = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/tier-lists" }),
   schema: z.object({
     ...baseFields,
-    coverImageUrl: z.string().url().optional(),
+    coverImageUrl: optionalUrl,
     tiers: z.array(tierGroupSchema).default([]),
   }),
 });
@@ -86,7 +98,7 @@ const tierLists = defineCollection({
 const topRankItemSchema = z.object({
   title: z.string(),
   year: z.number().int().optional(),
-  posterUrl: z.string().url().optional(),
+  posterUrl: optionalUrl,
   description: z.string().optional(),
 });
 
@@ -94,7 +106,7 @@ const top10 = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/top-10" }),
   schema: z.object({
     ...baseFields,
-    coverImageUrl: z.string().url().optional(),
+    coverImageUrl: optionalUrl,
     /** Ordered #1 -> last; rendered as countdown (last -> #1) */
     items: z.array(topRankItemSchema).default([]),
   }),
@@ -127,7 +139,7 @@ const about = defineCollection({
   loader: glob({ pattern: "about.md", base: "./src/content/about" }),
   schema: z.object({
     title: z.string().default("About MovieMan"),
-    avatarUrl: z.string().url().optional(),
+    avatarUrl: optionalUrl,
     updatedDate: z.coerce.date().optional(),
   }),
 });
